@@ -1,0 +1,19 @@
+{
+  "name": "adakti",
+  "version": "0.1.0",
+  "description": "Connect Claude to your Adakti trading journal (read-only) and review your trades, prop firm limits and payouts with your own numbers.",
+  "author": {
+    "name": "Adakti",
+    "url": "https://adakti.com"
+  },
+  "homepage": "https://adakti.com/integrations/ai-assistants",
+  "keywords": [
+    "trading-journal",
+    "prop-firm",
+    "futures",
+    "trading",
+    "mcp"
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://adakti.com/legal/confidentialite"
+}

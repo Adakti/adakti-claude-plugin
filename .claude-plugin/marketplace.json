@@ -1,0 +1,12 @@
+{
+  "name": "adakti",
+  "description": "Official Adakti plugin for Claude Code.",
+  "owner": { "name": "Adakti" },
+  "plugins": [
+    {
+      "name": "adakti",
+      "source": "./",
+      "description": "Review your trades, prop firm limits and payouts from your Adakti trading journal (read-only)."
+    }
+  ]
+}
