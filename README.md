@@ -17,7 +17,7 @@ More examples in the [prompt library](https://adakti.com/integrations/ai-assista
 
 ## Install
 
-You need an [Adakti account](https://adakti.com). In Claude Code:
+You need an [Adakti account](https://adakti.com) whose plan includes the AI connector (see [pricing](https://adakti.com/pricing)). In Claude Code:
 
 ```
 /plugin marketplace add Adakti/adakti-claude-plugin
